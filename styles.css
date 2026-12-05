@@ -1383,20 +1383,17 @@ h1 span,
     linear-gradient(
       90deg,
       rgba(5, 11, 23, 0.98) 0%,
-      rgba(5, 11, 23, 0.91) 38%,
-      rgba(5, 11, 23, 0.54) 70%,
-      rgba(5, 11, 23, 0.28) 100%
+      rgba(5, 11, 23, 0.88) 35%,
+      rgba(5, 11, 23, 0.52) 67%,
+      rgba(5, 11, 23, 0.25) 100%
     ),
     linear-gradient(0deg, var(--bg) 0%, transparent 25%),
     url("images/heros/About.png");
   background-position:
     center,
     center,
-    right 8% center;
-  background-size:
-    cover,
-    cover,
-    min(70%, 980px) auto;
+    right center;
+  background-size: cover, cover, cover;
 }
 .portfolio-page .page-intro {
   background-image:
@@ -1420,20 +1417,17 @@ h1 span,
     linear-gradient(
       90deg,
       rgba(5, 11, 23, 0.98) 0%,
-      rgba(5, 11, 23, 0.9) 38%,
-      rgba(5, 11, 23, 0.58) 72%,
-      rgba(5, 11, 23, 0.32) 100%
+      rgba(5, 11, 23, 0.88) 35%,
+      rgba(5, 11, 23, 0.52) 67%,
+      rgba(5, 11, 23, 0.25) 100%
     ),
     linear-gradient(0deg, var(--bg) 0%, transparent 25%),
-    url("images/heros/Prices.png");
+    url("images/heros/Pricing.png");
   background-position:
     center,
     center,
-    right 8% center;
-  background-size:
-    cover,
-    cover,
-    min(68%, 950px) auto;
+    right center;
+  background-size: cover, cover, cover;
 }
 .policies-page .page-intro {
   background-image:
